@@ -6,3 +6,5 @@ a 16yr old, class 9 student. who has autism spectrum disorder and loves doing ra
 > i may take a long time to respond to an email, and i may be inactive or really slow with my PR's
 > it's because of study pressures and life, don't mind. thank you!
 > and please don't send me any advert or promotional links, i will not read them. (you can use ai to write your texts but no ads)
+
+[![debarkak's GitYear](https://www.gityear.com/api/card/debarkak?theme=indigoCoral)](https://www.gityear.com/debarkak)
